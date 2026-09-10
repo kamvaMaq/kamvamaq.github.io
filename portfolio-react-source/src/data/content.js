@@ -8,13 +8,6 @@ export const nav = [
   { label: 'Contact', href: '#contact' },
 ];
 
-export const stats = [
-  { value: '2026', label: 'Graduate' },
-  { value: '5+', label: 'Featured Projects' },
-  { value: '6+', label: 'Certifications' },
-  { value: 'Full-Stack', label: 'Development' },
-];
-
 export const coreStrengths = [
   'Full-Stack Development',
   'Backend Development',
@@ -173,6 +166,13 @@ export const certifications = [
     date: '2022',
     credentialFile: null,
   },
+];
+
+export const stats = [
+  { value: '2026', label: 'Graduate' },
+  { value: `${projects.length}+`, label: 'Featured Projects' },
+  { value: `${certifications.length}+`, label: 'Certifications' },
+  { value: 'Full-Stack', label: 'Development' },
 ];
 
 export const education = {
