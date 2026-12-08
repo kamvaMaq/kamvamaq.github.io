@@ -26,7 +26,7 @@ export default function Experience() {
         <div className="relative border-l-2 border-slate-200 dark:border-white/10 pl-8 max-w-2xl">
           {experience.map((job, i) => (
             <motion.div
-              key={job.company}
+              key={job.role}
               variants={reveal}
               initial="hidden"
               whileInView="visible"
@@ -50,9 +50,13 @@ export default function Experience() {
                   <span className="flex items-center gap-1.5"><Calendar size={13} /> {job.date}</span>
                   <span className="flex items-center gap-1.5"><MapPin size={13} /> {job.location}</span>
                 </div>
-                <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  {job.description}
-                </p>
+                {job.bullets ? (
+                  <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed list-disc pl-5 marker:text-accent">
+                    {job.bullets.map((b) => <li key={b}>{b}</li>)}
+                  </ul>
+                ) : (
+                  <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{job.description}</p>
+                )}
               </div>
             </motion.div>
           ))}

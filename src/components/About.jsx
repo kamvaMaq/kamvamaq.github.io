@@ -36,19 +36,19 @@ export default function About() {
             className="text-slate-600 dark:text-slate-300 leading-relaxed space-y-4"
           >
             <p>
-              I&apos;m a Graduate Software Developer, recently graduating with a{' '}
+              I&apos;m a Junior Software Developer who graduated with a{' '}
               <strong className="text-slate-800 dark:text-white">National Diploma in Information Technology</strong>{' '}
               from <strong className="text-slate-800 dark:text-white">Nelson Mandela University</strong> in April 2026.
-              I focus on full-stack development using C#, ASP.NET Core, React, and SQL Server.
+              I have hands-on experience with C#, .NET, ASP.NET Core, Entity Framework and SQL Server, and I&apos;m currently completing CAPACITI&apos;s software development programme under coaching and mentorship.
             </p>
             <p>
-              My work spans clean REST APIs, fintech applications, and AI-powered tools — combining
-              solid software architecture with practical, real-world problem solving. I&apos;m especially
-              interested in where AI applications and everyday software intersect.
+              I&apos;ve built database-driven web applications and REST APIs, and completed Software Testing
+              &amp; Quality Assurance training with a manual testing project covering test planning, test
+              case design, execution and defect logging. My other projects span fintech and AI-powered tools.
             </p>
             <p>
-              I approach every project with continuous learning in mind, staying current with modern
-              tools and best practices as I grow into a well-rounded software engineer.
+              I&apos;m comfortable with object-oriented programming, debugging, Git/GitHub and documenting
+              solutions, and I&apos;m eager to learn from senior developers as I grow.
             </p>
           </motion.div>
 

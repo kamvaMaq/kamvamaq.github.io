@@ -35,7 +35,9 @@ export default function Certifications() {
               <h3 className="font-display font-semibold text-sm text-slate-900 dark:text-white mb-1.5 leading-snug">
                 {cert.title}
               </h3>
-              <p className="text-xs text-accent dark:text-accent-light font-medium mb-1">{cert.issuer}</p>
+              {cert.issuer && (
+                <p className="text-xs text-accent dark:text-accent-light font-medium mb-1">{cert.issuer}</p>
+              )}
               <p className="text-xs text-slate-500 dark:text-slate-400 mb-4">{cert.date}</p>
               {cert.credentialFile && (
                 <a

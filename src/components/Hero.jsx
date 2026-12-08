@@ -49,7 +49,7 @@ export default function Hero() {
             custom={2}
             className="text-lg font-medium text-slate-500 dark:text-slate-400 mb-5"
           >
-            Graduate Software Developer
+            Junior Software Developer
           </motion.p>
 
           <motion.p
@@ -59,9 +59,9 @@ export default function Hero() {
             custom={3}
             className="text-slate-600 dark:text-slate-300 max-w-lg mb-8 leading-relaxed"
           >
-            Building robust, scalable web applications with C#, .NET, React and modern AI
-            technologies. Passionate about clean code, practical problem-solving and building
-            software that creates real-world impact.
+            Hands-on with C#, .NET, ASP.NET Core and SQL Server, building database-driven web
+            applications and REST APIs, backed by manual software testing and QA training.
+            Eager to contribute to the development, testing and support of production systems.
           </motion.p>
 
           <motion.div
@@ -128,7 +128,7 @@ export default function Hero() {
           <div className="relative w-64 sm:w-72 rounded-2xl overflow-hidden border border-slate-200 dark:border-white/10 shadow-xl">
             <img
               src="/kamva_pic.jpg"
-              alt="Portrait of Kamva Maqinana, Graduate Software Developer"
+              alt="Portrait of Kamva Maqinana, Junior Software Developer"
               className="w-full h-full object-cover"
               width={480}
               height={640}

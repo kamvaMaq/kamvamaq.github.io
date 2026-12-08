@@ -10,7 +10,7 @@ export default function Footer() {
           <img src="/logo.png" alt="Kamva Maqinana logo" className="w-8 h-8 rounded-lg object-cover" />
           <div>
             <p className="font-display font-semibold text-sm text-slate-800 dark:text-white">Kamva Maqinana</p>
-            <p className="text-xs text-slate-500 dark:text-slate-400">Graduate Software Developer</p>
+            <p className="text-xs text-slate-500 dark:text-slate-400">Junior Software Developer</p>
           </div>
         </div>
 
